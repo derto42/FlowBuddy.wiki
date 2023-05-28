@@ -4,6 +4,7 @@ I think that code through naming and structure should document itself as much as
 
 # Doc Strings
 ## Modules
+Based on inspection of about 10 module on 5/28/2023 doc strings are not generally present -- does this represent the desired standard?
 ## Classes
 ## Methods
 ## Functions
