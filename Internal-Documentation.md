@@ -16,3 +16,15 @@ Based on inspection of about 10 module on 5/28/2023 some, but not the majority o
 # Guidance on comments
 ...
 
+
+***
+## Formatters and linters
+
+Black for formatting and ruff for linting as given in requirements file, A plan is to automate the process by using github actions soon, 
+
+
+***
+
+Loggers
+ 
+To get the working and happening to each and every script and processes, work under progress
