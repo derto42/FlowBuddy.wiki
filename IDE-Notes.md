@@ -10,6 +10,9 @@ Spyder seems to be incompatible with the version of QT used in the Flow Buddy.  
 .... QWidget: Must construct a QApplication before a QWidget   is  one of the error messages I have gotten.
 
 ## VSCode
+Now running in a python10 environment, used link below for setup, after installing under Anaconda/Conda.
+
+### Earlier problems
 Seems to set up ok but in the end get a message that six not found, despite opening Python and running install six, runs fine.
 Fought with it a bit and gave up.
 
